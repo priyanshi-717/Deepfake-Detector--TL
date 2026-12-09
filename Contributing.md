@@ -13,13 +13,6 @@ Welcome to Deepfake Detector!
 6. Push to your fork.
 7. Submit a Pull Request to the original repository.
 
-## Branch Naming
-
-Use the following conventions:
-
-- feature/student-name
-- bugfix/student-name
-- docs/student-name
 
 ## Commit Messages
 
