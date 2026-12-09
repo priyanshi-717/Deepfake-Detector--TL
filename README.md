@@ -5,7 +5,7 @@
 Clone the repository:
 
 ```bash
-git clone https://github.com/priyanshi-717/Deepfake-Detector--TL.git
+git clone https://github.com/priyanshi-717/Deepfake-Detector-TL.git
 cd Deepfake-Detector-TL
 ```
 
