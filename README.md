@@ -1,4 +1,4 @@
-#Deepfake Detection (Image & Video Analyzer)
+# Deepfake Detector
 
 ## Installation
 
@@ -15,16 +15,18 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-###📖 Detailed Description
+
+
+### 📖 Detailed Description
 
 AI-generated faces and deepfake videos are everywhere today. In this project, you will build a **Deepfake Detection Web App** that takes an image or short video, extracts faces frame-by-frame, and predicts whether the media is **Real or AI-Manipulated**, highlighting suspicious confidence scores.
 
 **1st-Year Friendly Approach:** You do **not** need to train massive Vision Transformers from scratch! You will start by learning how face detection and pre-trained deep learning models work (using HuggingFace / PyTorch), build an end-to-end **Streamlit or Gradio web app**, and then optionally fine-tune or compare two models in Week 3.
 
-###🎯 Pre-requisites & What You’ll Learn
+### 🎯 Pre-requisites & What You’ll Learn
+
 - **Pre-requisites:** Basic Python. Curiosity about AI & Computer Vision—all ML/PyTorch basics are covered in Week 1!
 - **What You’ll Learn:** Video/image processing with OpenCV, face cropping (MediaPipe/MTCNN), using pre-trained CNN/ViT deepfake classifiers from HuggingFace, evaluating accuracy/false positives, and deploying an interactive AI demo.
-
 ### 📅 4-Week Roadmap (Learn + Build)
 
 - **Week 1 — Python CV & ML Foundations (Learn)**
