@@ -1,3 +1,6 @@
+# Proposal 
+this is my initial README
+
 # Deepfake Detector
 
 ## Installation
