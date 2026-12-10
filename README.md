@@ -27,6 +27,15 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 
 - **Pre-requisites:** Basic Python. Curiosity about AI & Computer Vision—all ML/PyTorch basics are covered in Week 1!
 - **What You’ll Learn:** Video/image processing with OpenCV, face cropping (MediaPipe/MTCNN), using pre-trained CNN/ViT deepfake classifiers from HuggingFace, evaluating accuracy/false positives, and deploying an interactive AI demo.
+
+- ## Proposed Methodology (Initial Draft)
+
+- **Input Handling:** Accept an uploaded image or short video in a Streamlit web app; extract frames for videos using OpenCV and sample a configurable number of frames (starting around 16 evenly spaced frames per short clip) for faster processing.
+- **Face Extraction:** Detect and crop facial regions per image or sampled video frame using MediaPipe Face Detection (with fallback/padding handling if no face or multiple faces appear).
+- **Classification:** Pass cropped face images into a pre-trained deepfake image classifier (CNN/ViT from HuggingFace / PyTorch) to obtain Real vs. AI-Manipulated probabilities/confidence scores, and optionally compare a second model during video testing.
+- **Video Aggregation & Evaluation:** Aggregate frame-level predictions across sampled frames (e.g., mean/max manipulation score and flagged frame ratio) and evaluate on a small sample set to track accuracy, false positives, and failure cases.
+
+- 
 ### 📅 4-Week Roadmap (Learn + Build)
 
 - **Week 1 — Python CV & ML Foundations (Learn)**
