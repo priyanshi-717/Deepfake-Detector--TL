@@ -1,11 +1,17 @@
 # Deepfake Detector
 
+This is the initial READme file requested to be submitted. 
+I have very little knowledge of Machine Learning, so i am unable to propose correct working methodology.
+
+Problem : Deepfake Detection using ML.
+Pick a baseline model or train one from scratch and train it on the required dataset and using appropriate evaluation to make a good deepfake detector.
+
 ## Installation
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/priyanshi-717/Deepfake-Detector-TL.git
+git clone https://github.com/doyamverma/Deepfake-Detector-TL.git
 cd Deepfake-Detector-TL
 ```
 
