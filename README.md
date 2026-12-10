@@ -61,3 +61,7 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 - [ ]  End-to-end face-extraction + Real/Fake classification pipeline (image + short video)
 - [ ]  Deployed Streamlit / HuggingFace Spaces web app
 - [ ]  GitHub repo with accuracy notes + 2-minute demo video
+
+## Proposed approach
+
+I will start by sampling video frames and cropping the faces I find. I will use a pretrained classifier to score each face crop as an individual image. This will give me an image baseline. For short videos, I will later combine the frame scores into one prediction per clip. I will compare the image and video predictions with labels on real and manipulated samples to see which cases the detector gets wrong.
