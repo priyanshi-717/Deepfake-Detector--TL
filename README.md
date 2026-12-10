@@ -1,5 +1,21 @@
 # Deepfake Detector
 
+## Contributor: rishabhg-ux
+
+### Initial Implementation Plan
+
+The initial approach for this project is to build an end-to-end deepfake detection pipeline using pre-trained deep learning models.
+
+The planned workflow includes:
+
+1. Detect and extract faces from input images using MediaPipe.
+2. Preprocess the extracted faces for model inference.
+3. Use a pre-trained deepfake classification model to predict Real or Fake.
+4. Extend the pipeline to support short videos by sampling frames and aggregating predictions.
+5. Evaluate the model using a public deepfake dataset and report its performance.
+
+The implementation will be developed incrementally, with experiments, evaluation results, and deployment details documented as the project progresses.
+
 ## Installation
 
 Clone the repository:
@@ -61,3 +77,5 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 - [ ]  End-to-end face-extraction + Real/Fake classification pipeline (image + short video)
 - [ ]  Deployed Streamlit / HuggingFace Spaces web app
 - [ ]  GitHub repo with accuracy notes + 2-minute demo video
+
+
