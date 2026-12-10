@@ -61,3 +61,15 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 - [ ]  End-to-end face-extraction + Real/Fake classification pipeline (image + short video)
 - [ ]  Deployed Streamlit / HuggingFace Spaces web app
 - [ ]  GitHub repo with accuracy notes + 2-minute demo video
+
+---
+
+### 🧠 Proposed Methodology (Initial Draft — `saivashista-23`)
+
+> *Note: This is an initial outline for setting up the contributor branch and will be refined as implementation progresses.*
+
+1. **Input & Frame Extraction:** Accept an image or short video and sample frames using OpenCV.
+2. **Face Detection & Cropping:** Detect and extract aligned face regions per frame using MediaPipe / MTCNN.
+3. **Transfer Learning Classification:** Evaluate pre-trained CNN / Vision Transformer deepfake detectors (PyTorch / HuggingFace `transformers`) on cropped faces, with optional fine-tuning and model comparison.
+4. **Temporal Aggregation (Videos):** Aggregate frame-level Real vs. Fake confidence scores across sampled frames to produce a final video prediction.
+5. **Evaluation & Deployment:** Benchmark on public deepfake samples (e.g., FaceForensics++ / Celeb-DF) using accuracy and confusion matrix metrics, and deploy an interactive Streamlit / Gradio demo.
