@@ -5,8 +5,8 @@
 Clone the repository:
 
 ```bash
-git clone https://github.com/priyanshi-717/Deepfake-Detector-TL.git
-cd Deepfake-Detector-TL
+git clone https://github.com/The-Dark-Kode/Deepfake-Detector.git
+cd Deepfake-Detector
 ```
 
 Install dependencies:
