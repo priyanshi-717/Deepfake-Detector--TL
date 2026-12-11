@@ -61,3 +61,19 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 - [ ]  End-to-end face-extraction + Real/Fake classification pipeline (image + short video)
 - [ ]  Deployed Streamlit / HuggingFace Spaces web app
 - [ ]  GitHub repo with accuracy notes + 2-minute demo video
+
+---
+
+### 🧪 Preliminary Methodology (Basic Draft)
+
+The project follows a basic approach to detect whether an image or video is real or AI-generated.
+
+1. **Input:** The user uploads an image or a short video through the web application.
+2. **Frame Extraction:** If the input is a video, OpenCV extracts some frames from it. For images, this step is not required.
+3. **Face Detection:** The system detects human faces using tools such as MediaPipe or MTCNN.
+4. **Image Processing:** The detected faces are cropped and resized into a suitable format for the deep learning model.
+5. **Deepfake Detection:** A pre-trained deep learning model using CNN or Vision Transformer technology analyses the face and predicts whether it is real or fake.
+6. **Prediction:** For videos, predictions from different frames are combined to generate an overall result.
+7. **Final Output:** The application displays the result as Real or Fake along with a confidence score.
+
+**Note:** This is a basic initial methodology. The exact model, face detection technique, and prediction process may change during implementation and testing.
