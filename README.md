@@ -61,3 +61,17 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 - [ ]  End-to-end face-extraction + Real/Fake classification pipeline (image + short video)
 - [ ]  Deployed Streamlit / HuggingFace Spaces web app
 - [ ]  GitHub repo with accuracy notes + 2-minute demo video
+
+## Initial Contribution
+
+### Project Understanding
+This project aims to develop a Deepfake Detection Web Application that identifies whether an uploaded image or short video is real or AI-manipulated.
+
+### Proposed Work
+- Study existing deepfake detection techniques.
+- Explore suitable deep learning and transfer learning approaches.
+- Understand face extraction and frame-wise video analysis.
+- Explore methods for classifying real and manipulated media.
+
+### Current Status
+Initial project understanding and methodology exploration. The proposed methodology will be refined during further development.
