@@ -61,3 +61,43 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 - [ ]  End-to-end face-extraction + Real/Fake classification pipeline (image + short video)
 - [ ]  Deployed Streamlit / HuggingFace Spaces web app
 - [ ]  GitHub repo with accuracy notes + 2-minute demo video
+
+---
+
+## Individual Project
+
+**Name:** Kartikeyan PVJ  
+**Enrollment Number:** 24323028  
+
+### Project Objective
+
+To develop an end-to-end deepfake detection application
+capable of identifying potentially manipulated faces
+in images and videos using computer vision and deep
+learning techniques.
+
+### Proposed Methodology
+
+1. Image preprocessing and video frame extraction.
+2. Face detection and cropping.
+3. Pre-trained deepfake classification.
+4. Frame-level prediction and video-level score aggregation.
+5. Model evaluation and performance analysis.
+6. Interactive web application development and deployment.
+
+### Proposed Technology Stack
+
+- Python
+- OpenCV
+- PyTorch
+- Hugging Face Transformers
+- MediaPipe / MTCNN
+- Streamlit
+- NumPy
+- Scikit-learn
+
+### Project Status
+
+Currently in the initial learning and development phase.
+The methodology, model selection and implementation
+details will be updated as the project progresses.
