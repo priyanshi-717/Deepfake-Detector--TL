@@ -64,10 +64,9 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 
 ---
 
-### 🧪 Preliminary Methodology (Basic Draft)
+###  Preliminary Methodology
 
-The project follows a basic approach to detect whether an image or video is real or AI-generated.
-
+The project follows a basic approach to detect whether an image or video is real or AI-generated.                                                                            
 1. **Input:** The user uploads an image or a short video through the web application.
 2. **Frame Extraction:** If the input is a video, OpenCV extracts some frames from it. For images, this step is not required.
 3. **Face Detection:** The system detects human faces using tools such as MediaPipe or MTCNN.
@@ -75,5 +74,3 @@ The project follows a basic approach to detect whether an image or video is real
 5. **Deepfake Detection:** A pre-trained deep learning model using CNN or Vision Transformer technology analyses the face and predicts whether it is real or fake.
 6. **Prediction:** For videos, predictions from different frames are combined to generate an overall result.
 7. **Final Output:** The application displays the result as Real or Fake along with a confidence score.
-
-**Note:** This is a basic initial methodology. The exact model, face detection technique, and prediction process may change during implementation and testing.
