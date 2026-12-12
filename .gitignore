@@ -1,4 +1,4 @@
-﻿.venv/
+.venv/
 .cache/
 models_cache/
 __pycache__/
@@ -22,3 +22,4 @@ results/
 
 .env
 *.local.bak
+*.webm

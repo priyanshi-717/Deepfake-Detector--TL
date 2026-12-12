@@ -53,7 +53,7 @@ class ExtractionResult:
         return sum(f.n_faces > 1 for f in with_face) / len(with_face) if with_face else 0.0
 
 
-def extract_media(path, detector, lim: MediaLimits = MediaLimits()) -> ExtractionResult:
+def extract_media(path, detector, lim: MediaLimits = MediaLimits(), frame_fn=None) -> ExtractionResult:
     path, res = Path(path), ExtractionResult()
     timer = res.timer
     try:
@@ -67,6 +67,8 @@ def extract_media(path, detector, lim: MediaLimits = MediaLimits()) -> Extractio
 
         per_frame = []
         for idx, t, bgr in raw:
+            if frame_fn is not None:
+                bgr = frame_fn(bgr, idx)                  # degradation hook (stress tests only)
             with timer.stage("detect"):
                 faces = detector.detect(bgr)
             with timer.stage("crop"):
@@ -106,9 +108,11 @@ def extract_media(path, detector, lim: MediaLimits = MediaLimits()) -> Extractio
     return res
 
 
-def extract_with_fallback(path, primary, fallback, lim: MediaLimits = MediaLimits()) -> ExtractionResult:
+def extract_with_fallback(path, primary, fallback, lim: MediaLimits = MediaLimits(), frame_fn=None) -> ExtractionResult:
+    """Cheap detector first; re-run with the slower, higher-recall detector only if no usable face track.
+    lim.margin is expressed in primary-detector (BlazeFace) box convention."""
     def go(det):
-        return extract_media(path, det, replace(lim, margin=margin_for(det.name, lim.margin)))
+        return extract_media(path, det, replace(lim, margin=margin_for(det.name, lim.margin)), frame_fn)
 
     res = go(primary)
     res.meta["detector"] = primary.name
