@@ -61,3 +61,38 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 - [ ]  End-to-end face-extraction + Real/Fake classification pipeline (image + short video)
 - [ ]  Deployed Streamlit / HuggingFace Spaces web app
 - [ ]  GitHub repo with accuracy notes + 2-minute demo video
+
+
+
+## Project Proposal
+
+**Student Name:** Anirudh
+**Enrollment Number:** 25116035
+
+### Objective
+
+To develop a Deepfake Detection Web Application
+that classifies images and videos as real or
+AI-manipulated using computer vision and deep learning.
+
+### Proposed Methodology
+
+1. Extract video frames using OpenCV.
+2. Detect and crop faces using MediaPipe.
+3. Preprocess the extracted facial images.
+4. Use a pre-trained deep learning model for classification.
+5. Evaluate model performance using suitable metrics.
+6. Develop a user-friendly web application for detection.
+
+### Technologies
+
+- Python
+- OpenCV
+- MediaPipe
+- PyTorch
+- Hugging Face
+- Streamlit or Gradio
+
+### Project Status
+
+Currently under development.
