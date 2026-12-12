@@ -61,3 +61,65 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 - [ ]  End-to-end face-extraction + Real/Fake classification pipeline (image + short video)
 - [ ]  Deployed Streamlit / HuggingFace Spaces web app
 - [ ]  GitHub repo with accuracy notes + 2-minute demo video
+## Proposed Methodology
+
+### 1. Project Overview
+
+The objective of this project is to develop a Deepfake Detection System capable of identifying manipulated facial images and videos. The system will analyze facial features and visual patterns using deep learning techniques to classify the input media as Real or Fake.
+
+### 2. Proposed Approach
+
+The implementation will follow a modular pipeline:
+
+**A. Input Processing**
+- Accept image and short video uploads from users.
+- Validate the uploaded file format.
+- Extract frames from videos using OpenCV.
+
+**B. Face Detection and Preprocessing**
+- Detect faces in images and extracted video frames using a suitable face detection method such as MediaPipe or MTCNN.
+- Crop and resize detected faces to match the input requirements of the classification model.
+- Apply the necessary normalization and preprocessing.
+
+**C. Deepfake Classification**
+- Explore pretrained deepfake detection models available through Hugging Face and PyTorch.
+- Use a suitable pretrained CNN or Vision Transformer-based classifier.
+- Generate prediction scores for each processed face or frame.
+- Evaluate model performance before finalizing the model selection.
+
+**D. Video-Level Prediction**
+- Analyze multiple sampled frames from the uploaded video.
+- Aggregate individual frame-level prediction scores to obtain an overall video-level prediction.
+- Examine variations in predictions across frames to identify potentially manipulated content.
+
+**E. Result Visualization**
+- Display the predicted class (Real or Fake).
+- Show the corresponding confidence score.
+- Present frame-level results for video inputs wherever applicable.
+
+### 3. Technology Stack
+
+- **Programming Language:** Python
+- **Deep Learning:** PyTorch, Hugging Face Transformers
+- **Computer Vision:** OpenCV, MediaPipe / MTCNN
+- **Web Application:** Streamlit
+- **Development Environment:** VS Code / Google Colab
+
+### 4. Model Evaluation
+
+The model will be evaluated using publicly available deepfake datasets or permitted benchmark samples.
+
+Evaluation metrics will include:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+Special attention will be given to false positives and false negatives to understand the model's limitations.
+
+### 5. Expected Outcome
+
+The expected outcome is an interactive web application that accepts facial images and short videos, processes the input through a deepfake detection pipeline, and displays Real/Fake predictions with confidence scores.
+
+The final implementation and model selection will be refined based on experimental results and performance evaluation.
